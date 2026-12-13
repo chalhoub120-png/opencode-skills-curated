@@ -25,11 +25,119 @@
       ]
     },
     {
+      "name": "artifacts-builder",
+      "version": "1",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "scripts/bundle-artifact.sh",
+        "scripts/init-artifact.sh",
+        "scripts/shadcn-components.tar.gz"
+      ]
+    },
+    {
       "name": "brain-dump",
       "version": "1",
       "files": [
         "SKILL.md",
         "evals/evals.json"
+      ]
+    },
+    {
+      "name": "brand-guidelines",
+      "version": "1",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "canvas-design",
+      "version": "1",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "canvas-fonts/ArsenalSC-OFL.txt",
+        "canvas-fonts/ArsenalSC-Regular.ttf",
+        "canvas-fonts/BigShoulders-Bold.ttf",
+        "canvas-fonts/BigShoulders-OFL.txt",
+        "canvas-fonts/BigShoulders-Regular.ttf",
+        "canvas-fonts/Boldonse-OFL.txt",
+        "canvas-fonts/Boldonse-Regular.ttf",
+        "canvas-fonts/BricolageGrotesque-Bold.ttf",
+        "canvas-fonts/BricolageGrotesque-OFL.txt",
+        "canvas-fonts/BricolageGrotesque-Regular.ttf",
+        "canvas-fonts/CrimsonPro-Bold.ttf",
+        "canvas-fonts/CrimsonPro-Italic.ttf",
+        "canvas-fonts/CrimsonPro-OFL.txt",
+        "canvas-fonts/CrimsonPro-Regular.ttf",
+        "canvas-fonts/DMMono-OFL.txt",
+        "canvas-fonts/DMMono-Regular.ttf",
+        "canvas-fonts/EricaOne-OFL.txt",
+        "canvas-fonts/EricaOne-Regular.ttf",
+        "canvas-fonts/GeistMono-Bold.ttf",
+        "canvas-fonts/GeistMono-OFL.txt",
+        "canvas-fonts/GeistMono-Regular.ttf",
+        "canvas-fonts/Gloock-OFL.txt",
+        "canvas-fonts/Gloock-Regular.ttf",
+        "canvas-fonts/IBMPlexMono-Bold.ttf",
+        "canvas-fonts/IBMPlexMono-OFL.txt",
+        "canvas-fonts/IBMPlexMono-Regular.ttf",
+        "canvas-fonts/IBMPlexSerif-Bold.ttf",
+        "canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+        "canvas-fonts/IBMPlexSerif-Italic.ttf",
+        "canvas-fonts/IBMPlexSerif-Regular.ttf",
+        "canvas-fonts/InstrumentSans-Bold.ttf",
+        "canvas-fonts/InstrumentSans-BoldItalic.ttf",
+        "canvas-fonts/InstrumentSans-Italic.ttf",
+        "canvas-fonts/InstrumentSans-OFL.txt",
+        "canvas-fonts/InstrumentSans-Regular.ttf",
+        "canvas-fonts/InstrumentSerif-Italic.ttf",
+        "canvas-fonts/InstrumentSerif-Regular.ttf",
+        "canvas-fonts/Italiana-OFL.txt",
+        "canvas-fonts/Italiana-Regular.ttf",
+        "canvas-fonts/JetBrainsMono-Bold.ttf",
+        "canvas-fonts/JetBrainsMono-OFL.txt",
+        "canvas-fonts/JetBrainsMono-Regular.ttf",
+        "canvas-fonts/Jura-Light.ttf",
+        "canvas-fonts/Jura-Medium.ttf",
+        "canvas-fonts/Jura-OFL.txt",
+        "canvas-fonts/LibreBaskerville-OFL.txt",
+        "canvas-fonts/LibreBaskerville-Regular.ttf",
+        "canvas-fonts/Lora-Bold.ttf",
+        "canvas-fonts/Lora-BoldItalic.ttf",
+        "canvas-fonts/Lora-Italic.ttf",
+        "canvas-fonts/Lora-OFL.txt",
+        "canvas-fonts/Lora-Regular.ttf",
+        "canvas-fonts/NationalPark-Bold.ttf",
+        "canvas-fonts/NationalPark-OFL.txt",
+        "canvas-fonts/NationalPark-Regular.ttf",
+        "canvas-fonts/NothingYouCouldDo-OFL.txt",
+        "canvas-fonts/NothingYouCouldDo-Regular.ttf",
+        "canvas-fonts/Outfit-Bold.ttf",
+        "canvas-fonts/Outfit-OFL.txt",
+        "canvas-fonts/Outfit-Regular.ttf",
+        "canvas-fonts/PixelifySans-Medium.ttf",
+        "canvas-fonts/PixelifySans-OFL.txt",
+        "canvas-fonts/PoiretOne-OFL.txt",
+        "canvas-fonts/PoiretOne-Regular.ttf",
+        "canvas-fonts/RedHatMono-Bold.ttf",
+        "canvas-fonts/RedHatMono-OFL.txt",
+        "canvas-fonts/RedHatMono-Regular.ttf",
+        "canvas-fonts/Silkscreen-OFL.txt",
+        "canvas-fonts/Silkscreen-Regular.ttf",
+        "canvas-fonts/SmoochSans-Medium.ttf",
+        "canvas-fonts/SmoochSans-OFL.txt",
+        "canvas-fonts/Tektur-Medium.ttf",
+        "canvas-fonts/Tektur-OFL.txt",
+        "canvas-fonts/Tektur-Regular.ttf",
+        "canvas-fonts/WorkSans-Bold.ttf",
+        "canvas-fonts/WorkSans-BoldItalic.ttf",
+        "canvas-fonts/WorkSans-Italic.ttf",
+        "canvas-fonts/WorkSans-OFL.txt",
+        "canvas-fonts/WorkSans-Regular.ttf",
+        "canvas-fonts/YoungSerif-OFL.txt",
+        "canvas-fonts/YoungSerif-Regular.ttf"
       ]
     },
     {
@@ -47,6 +155,13 @@
       "name": "caveman",
       "version": "1",
       "files": "SKILL.md"
+    },
+    {
+      "name": "changelog-generator",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
     },
     {
       "name": "ci-security-scanning-with-strix",
@@ -67,6 +182,20 @@
       "version": "1",
       "files": [
         "LICENSE",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "competitive-ads-extractor",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "content-research-writer",
+      "version": "1",
+      "files": [
         "SKILL.md"
       ]
     },
@@ -103,6 +232,20 @@
       ]
     },
     {
+      "name": "developer-growth-analysis",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "domain-name-brainstormer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
       "name": "expense-report",
       "version": "1",
       "files": [
@@ -120,6 +263,13 @@
     },
     {
       "name": "fable-reference",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "file-organizer",
       "version": "1",
       "files": [
         "SKILL.md"
@@ -164,6 +314,13 @@
       ]
     },
     {
+      "name": "image-enhancer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
       "name": "inbox-triage",
       "version": "1",
       "files": [
@@ -172,11 +329,30 @@
       ]
     },
     {
+      "name": "internal-comms",
+      "version": "1",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "examples/3p-updates.md",
+        "examples/company-newsletter.md",
+        "examples/faq-answers.md",
+        "examples/general-comms.md"
+      ]
+    },
+    {
       "name": "invoice-generator",
       "version": "1",
       "files": [
         "SKILL.md",
         "evals/evals.json"
+      ]
+    },
+    {
+      "name": "invoice-organizer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
       ]
     },
     {
@@ -189,6 +365,20 @@
       "version": "1",
       "files": [
         "LICENSE",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "langsmith-fetch",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "lead-research-assistant",
+      "version": "1",
+      "files": [
         "SKILL.md"
       ]
     },
@@ -221,6 +411,13 @@
         "scripts/evaluation.py",
         "scripts/example_evaluation.xml",
         "scripts/requirements.txt"
+      ]
+    },
+    {
+      "name": "meeting-insights-analyzer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
       ]
     },
     {
@@ -435,6 +632,13 @@
       "files": "SKILL.md"
     },
     {
+      "name": "raffle-winner-picker",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
       "name": "skill-creator",
       "version": "1",
       "files": [
@@ -456,6 +660,42 @@
         "scripts/run_loop.py",
         "scripts/utils.py",
         "scripts/__init__.py"
+      ]
+    },
+    {
+      "name": "skill-share",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "slack-gif-creator",
+      "version": "1",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "core/color_palettes.py",
+        "core/easing.py",
+        "core/frame_composer.py",
+        "core/gif_builder.py",
+        "core/typography.py",
+        "core/validators.py",
+        "core/visual_effects.py",
+        "requirements.txt",
+        "templates/bounce.py",
+        "templates/explode.py",
+        "templates/fade.py",
+        "templates/flip.py",
+        "templates/kaleidoscope.py",
+        "templates/morph.py",
+        "templates/move.py",
+        "templates/pulse.py",
+        "templates/shake.py",
+        "templates/slide.py",
+        "templates/spin.py",
+        "templates/wiggle.py",
+        "templates/zoom.py"
       ]
     },
     {
@@ -489,6 +729,46 @@
       ]
     },
     {
+      "name": "tailored-resume-generator",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "template-skill",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "theme-factory",
+      "version": "1",
+      "files": [
+        "LICENSE.txt",
+        "SKILL.md",
+        "theme-showcase.pdf",
+        "themes/arctic-frost.md",
+        "themes/botanical-garden.md",
+        "themes/desert-rose.md",
+        "themes/forest-canopy.md",
+        "themes/golden-hour.md",
+        "themes/midnight-galaxy.md",
+        "themes/modern-minimalist.md",
+        "themes/ocean-depths.md",
+        "themes/sunset-boulevard.md",
+        "themes/tech-innovation.md"
+      ]
+    },
+    {
+      "name": "twitter-algorithm-optimizer",
+      "version": "1",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
       "name": "using-n8n-skills-official",
       "version": "1",
       "files": [
@@ -509,6 +789,14 @@
       "name": "vercel-web-design-guidelines",
       "version": "1",
       "files": "SKILL.md"
+    },
+    {
+      "name": "video-downloader",
+      "version": "1",
+      "files": [
+        "SKILL.md",
+        "scripts/download_video.py"
+      ]
     },
     {
       "name": "web-app-penetration-testing",
