@@ -19,26 +19,26 @@ graphify cursor install
 
 Prefer named platform commands (write project rules / hooks):
 
-| Platform                       | Command                                        |
-| ------------------------------ | ---------------------------------------------- |
-| Cursor                         | `graphify cursor install`                      |
-| Claude Code                    | `graphify claude install`                      |
-| Codex                          | `graphify codex install`                       |
-| OpenCode                       | `graphify opencode install`                    |
-| Google Antigravity             | `graphify antigravity install`                 |
-| Gemini CLI                     | `graphify gemini install`                      |
-| VS Code Copilot Chat           | `graphify vscode install`                      |
-| GitHub Copilot CLI             | `graphify copilot install`                     |
-| Aider                          | `graphify aider install`                       |
-| OpenClaw                       | `graphify claw install`                        |
-| Factory Droid                  | `graphify droid install`                       |
-| Trae                           | `graphify trae install`                        |
-| Trae CN                        | `graphify trae-cn install`                     |
-| Hermes                         | `graphify hermes install`                      |
-| Kiro                           | `graphify kiro install`                        |
-| Pi                             | `graphify pi install`                          |
+| Platform | Command |
+|----------|---------|
+| Cursor | `graphify cursor install` |
+| Claude Code | `graphify claude install` |
+| Codex | `graphify codex install` |
+| OpenCode | `graphify opencode install` |
+| Google Antigravity | `graphify antigravity install` |
+| Gemini CLI | `graphify gemini install` |
+| VS Code Copilot Chat | `graphify vscode install` |
+| GitHub Copilot CLI | `graphify copilot install` |
+| Aider | `graphify aider install` |
+| OpenClaw | `graphify claw install` |
+| Factory Droid | `graphify droid install` |
+| Trae | `graphify trae install` |
+| Trae CN | `graphify trae-cn install` |
+| Hermes | `graphify hermes install` |
+| Kiro | `graphify kiro install` |
+| Pi | `graphify pi install` |
 | Agent Skills (cross-framework) | `graphify install --project --platform agents` |
-| Kimi Code                      | `graphify install --platform kimi`             |
+| Kimi Code | `graphify install --platform kimi` |
 
 Alternatives via generic installer (same effect for many platforms):
 

@@ -5,27 +5,27 @@ Install once to the canonical location and link agents to it via `scripts/instal
 
 ## Canonical (source of truth)
 
-| Scope | Path                            |
-| ----- | ------------------------------- |
-| User  | `~/.agents/skills/graphify-me/` |
+| Scope | Path |
+|-------|------|
+| User | `~/.agents/skills/graphify-me/` |
 
 ## Agent directories (link targets)
 
 `install_skill.py` creates a symlink / junction / copy named `graphify-me` under:
 
-| Agent id      | Global skills parent                                              |
-| ------------- | ----------------------------------------------------------------- |
-| `agents`      | `~/.agents/skills` (canonical; no self-link)                      |
-| `cursor`      | `~/.cursor/skills`                                                |
-| `claude`      | `~/.claude/skills`                                                |
-| `codex`       | `$CODEX_HOME/skills` or `~/.codex/skills`                         |
-| `opencode`    | `$XDG_CONFIG_HOME/opencode/skills` or `~/.config/opencode/skills` |
-| `antigravity` | `~/.gemini/antigravity/skills`                                    |
-| `gemini`      | `~/.gemini/skills`                                                |
-| `windsurf`    | `~/.codeium/windsurf/skills`                                      |
-| `copilot`     | `~/.copilot/skills`                                               |
-| `kiro`        | `~/.kiro/skills`                                                  |
-| `amp`         | `$XDG_CONFIG_HOME/agents/skills`                                  |
+| Agent id | Global skills parent |
+|----------|----------------------|
+| `agents` | `~/.agents/skills` (canonical; no self-link) |
+| `cursor` | `~/.cursor/skills` |
+| `claude` | `~/.claude/skills` |
+| `codex` | `$CODEX_HOME/skills` or `~/.codex/skills` |
+| `opencode` | `$XDG_CONFIG_HOME/opencode/skills` or `~/.config/opencode/skills` |
+| `antigravity` | `~/.gemini/antigravity/skills` |
+| `gemini` | `~/.gemini/skills` |
+| `windsurf` | `~/.codeium/windsurf/skills` |
+| `copilot` | `~/.copilot/skills` |
+| `kiro` | `~/.kiro/skills` |
+| `amp` | `$XDG_CONFIG_HOME/agents/skills` |
 
 Project-local installs (optional): agents may also read `.agents/skills/` or `.cursor/skills/` inside a repo. Prefer linking those to the same package rather than copying files. For Graphify project wiring, use `graphify <platform> install` (see [install-commands.md](install-commands.md)), not duplicated skill trees.
 
